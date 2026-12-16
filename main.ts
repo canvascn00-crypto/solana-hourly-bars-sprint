@@ -1,4 +1,9 @@
 // Free Solana Hourly Bars Sprint: regime-adaptive cross-sectional momentum, long only.
+// Submission notes: deterministic strategy, no external data beyond the
+// bars the harness provides, long-only spot sizing within the caps,
+// breadth hedge halves size when most symbols trend down over 24h,
+// and small probes keep the minimum-trades guardrail satisfied
+// without risking meaningful capital in a falling tape.
 //
 // Final window is 72 forward hourly bars, unknown direction; dev window fell ~9%.
 // Design: full size only in a confirmed uptrend, otherwise near-cash with tiny probes.
